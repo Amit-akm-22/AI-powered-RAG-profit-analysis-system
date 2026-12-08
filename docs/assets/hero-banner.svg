@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" fill="none">
+  <defs>
+    <!-- Deep obsidian background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1324"/>
+      <stop offset="100%" stop-color="#090e1c"/>
+    </linearGradient>
+
+    <!-- Animated radial ambient glow -->
+    <radialGradient id="glowIndigo" cx="30%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#4f46e5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="78%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#06b6d4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 3D Bar Gradients -->
+    <linearGradient id="barTopIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="barLeftIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <linearGradient id="barRightIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <linearGradient id="barTopEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="barLeftEmerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="barRightEmerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+
+    <!-- Flowing shimmer beam -->
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pillStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Soft subtle grid pattern -->
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Canvas -->
+  <rect x="2" y="2" width="1196" height="276" rx="22" fill="url(#bgGrad)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="276" rx="22" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs -->
+  <circle cx="320" cy="70" r="240" fill="url(#glowIndigo)">
+    <animate attributeName="cx" values="300;380;300" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+  </circle>
+  <circle cx="940" cy="210" r="220" fill="url(#glowEmerald)">
+    <animate attributeName="cx" values="940;870;940" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+  </circle>
+
+  <!-- Top Left Status Pill -->
+  <g transform="translate(56, 46)">
+    <rect x="0" y="0" width="228" height="28" rx="14" fill="#131c33" stroke="url(#pillStroke)" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="18" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#c7d2fe" letter-spacing="0.4">HYBRID RAG + EXACT MATH</text>
+  </g>
+
+  <!-- Main Brand Typography -->
+  <g transform="translate(56, 118)">
+    <text x="0" y="0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.8">ProfitLens AI</text>
+    <text x="0" y="34" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="500" fill="#94a3b8">Excel-Grounded Profit Intelligence · Zero Hallucinated Arithmetic</text>
+  </g>
+
+  <!-- Animated Accent Transition Line -->
+  <g transform="translate(56, 178)">
+    <rect x="0" y="0" width="540" height="2" rx="1" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="0" y="0" width="180" height="2.5" rx="1.25" fill="url(#beamGrad)" filter="url(#softGlow)">
+      <animate attributeName="x" values="-40;390;-40" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    </rect>
+  </g>
+
+  <!-- Bottom Feature Micro-Tags -->
+  <g transform="translate(56, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="114" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="16" y="19" fill="#e2e8f0">12-Node Graph</text>
+
+    <rect x="126" y="0" width="132" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="142" y="19" fill="#e2e8f0">ChromaDB + BM25</text>
+
+    <rect x="270" y="0" width="128" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="286" y="19" fill="#e2e8f0">Google Drive Sync</text>
+
+    <rect x="410" y="0" width="106" height="30" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="426" y="19" fill="#34d399">Groq Verified</text>
+  </g>
+
+  <!-- Right Side: 3D Isometric Animated Analytics Sculpture -->
+  <g transform="translate(830, 32)">
+    <!-- Soft isometric pedestal platform -->
+    <polygon points="150,194 290,138 150,82 10,138" fill="#131c33" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <polygon points="10,138 150,194 150,206 10,150" fill="#1e1b4b" fill-opacity="0.85"/>
+    <polygon points="290,138 150,194 150,206 290,150" fill="#0f172a" fill-opacity="0.95"/>
+
+    <!-- Bar 1 (Left Isometric Indigo Cube) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="75,92 103,80 131,92 103,104" fill="url(#barTopIndigo)"/>
+      <polygon points="75,92 103,104 103,154 75,142" fill="url(#barLeftIndigo)"/>
+      <polygon points="131,92 103,104 103,154 131,142" fill="url(#barRightIndigo)"/>
+    </g>
+
+    <!-- Bar 2 (Center Tall Isometric Emerald Peak) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-11; 0,0" dur="4.2s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="122,42 152,29 182,42 152,55" fill="url(#barTopEmerald)"/>
+      <polygon points="122,42 152,55 152,164 122,151" fill="url(#barLeftEmerald)"/>
+      <polygon points="182,42 152,55 152,164 182,151" fill="url(#barRightEmerald)"/>
+      <!-- Glowing floating top jewel -->
+      <circle cx="152" cy="14" r="5" fill="#6ee7b7" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.95;0.4;0.95" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Bar 3 (Right Isometric Indigo Cube) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="3.5s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="170,74 198,62 226,74 198,86" fill="url(#barTopIndigo)"/>
+      <polygon points="170,74 198,86 198,154 170,142" fill="url(#barLeftIndigo)"/>
+      <polygon points="226,74 198,86 198,154 226,142" fill="url(#barRightIndigo)"/>
+    </g>
+
+    <!-- Orbiting micro data particles -->
+    <circle cx="52" cy="64" r="3" fill="#a5b4fc">
+      <animate attributeName="cy" values="64;52;64" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="248" cy="54" r="3.5" fill="#34d399">
+      <animate attributeName="cy" values="54;42;54" dur="2.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

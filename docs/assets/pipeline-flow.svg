@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 176" width="100%" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1526"/>
+      <stop offset="100%" stop-color="#090d19"/>
+    </linearGradient>
+
+    <linearGradient id="lineFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+
+    <!-- 3D Facet gradients -->
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <linearGradient id="emTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="emLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="emRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+
+    <linearGradient id="skyTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="skyLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="skyRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+
+    <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="1116" height="172" rx="18" fill="#070b14" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+
+  <!-- Transition Track + Flowing Animated Data Pulses -->
+  <path d="M 110 86 L 1010 86" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path id="trackPath" d="M 110 86 L 1010 86" stroke="url(#lineFlow)" stroke-opacity="0.45" stroke-width="2"/>
+
+  <circle r="4.5" fill="#818cf8" filter="url(#dotGlow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 110 86 L 1010 86"/>
+  </circle>
+  <circle r="4" fill="#34d399" filter="url(#dotGlow)">
+    <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 110 86 L 1010 86"/>
+  </circle>
+
+  <!-- Step 1: Google Drive -->
+  <g transform="translate(26, 28)">
+    <rect x="0" y="0" width="184" height="120" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <g transform="translate(92, 34)">
+      <animateTransform attributeName="transform" type="translate" values="92,34; 92,30; 92,34" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="0,-14 16,-7 0,0 -16,-7" fill="url(#skyTop)"/>
+      <polygon points="-16,-7 0,0 0,16 -16,9" fill="url(#skyLeft)"/>
+      <polygon points="16,-7 0,0 0,16 16,9" fill="url(#skyRight)"/>
+    </g>
+    <text x="92" y="79" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Google Drive</text>
+    <text x="92" y="99" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#7dd3fc">OAuth 2.0 Smart Sync</text>
+  </g>
+
+  <!-- Step 2: Excel Validation -->
+  <g transform="translate(246, 28)">
+    <rect x="0" y="0" width="184" height="120" rx="14" fill="url(#cardBg)" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.2"/>
+    <g transform="translate(92, 34)">
+      <animateTransform attributeName="transform" type="translate" values="92,34; 92,30; 92,34" dur="3.4s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="0,-14 16,-7 0,0 -16,-7" fill="url(#emTop)"/>
+      <polygon points="-16,-7 0,0 0,16 -16,9" fill="url(#emLeft)"/>
+      <polygon points="16,-7 0,0 0,16 16,9" fill="url(#emRight)"/>
+    </g>
+    <text x="92" y="79" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Excel Validator</text>
+    <text x="92" y="99" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6ee7b7">8-Col Atomic Guard</text>
+  </g>
+
+  <!-- Step 3: Hybrid RAG -->
+  <g transform="translate(466, 28)">
+    <rect x="0" y="0" width="184" height="120" rx="14" fill="url(#cardBg)" stroke="#818cf8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <g transform="translate(92, 34)">
+      <animateTransform attributeName="transform" type="translate" values="92,34; 92,30; 92,34" dur="3.4s" begin="0.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="0,-14 16,-7 0,0 -16,-7" fill="url(#cubeTop)"/>
+      <polygon points="-16,-7 0,0 0,16 -16,9" fill="url(#cubeLeft)"/>
+      <polygon points="16,-7 0,0 0,16 16,9" fill="url(#cubeRight)"/>
+    </g>
+    <text x="92" y="79" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Hybrid RAG + RRF</text>
+    <text x="92" y="99" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#a5b4fc">ChromaDB + BM25</text>
+  </g>
+
+  <!-- Step 4: Python Math Engine -->
+  <g transform="translate(686, 28)">
+    <rect x="0" y="0" width="184" height="120" rx="14" fill="url(#cardBg)" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.2"/>
+    <g transform="translate(92, 34)">
+      <animateTransform attributeName="transform" type="translate" values="92,34; 92,30; 92,34" dur="3.4s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="0,-14 16,-7 0,0 -16,-7" fill="url(#emTop)"/>
+      <polygon points="-16,-7 0,0 0,16 -16,9" fill="url(#emLeft)"/>
+      <polygon points="16,-7 0,0 0,16 16,9" fill="url(#emRight)"/>
+    </g>
+    <text x="92" y="79" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Python Math</text>
+    <text x="92" y="99" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6ee7b7">100% Exact Totals</text>
+  </g>
+
+  <!-- Step 5: Groq + UI -->
+  <g transform="translate(906, 28)">
+    <rect x="0" y="0" width="188" height="120" rx="14" fill="url(#cardBg)" stroke="#818cf8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <g transform="translate(94, 34)">
+      <animateTransform attributeName="transform" type="translate" values="94,34; 94,30; 94,34" dur="3.4s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="0,-14 16,-7 0,0 -16,-7" fill="url(#cubeTop)"/>
+      <polygon points="-16,-7 0,0 0,16 -16,9" fill="url(#cubeLeft)"/>
+      <polygon points="16,-7 0,0 0,16 16,9" fill="url(#cubeRight)"/>
+    </g>
+    <text x="94" y="79" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Groq Insights</text>
+    <text x="94" y="99" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#c7d2fe">LangGraph + React</text>
+  </g>
+</svg>

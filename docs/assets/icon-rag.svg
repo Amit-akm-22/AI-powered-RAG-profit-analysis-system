@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="36" height="36" fill="none">
+  <defs>
+    <linearGradient id="rTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="rLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <linearGradient id="rRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d1628" stroke="#818cf8" stroke-opacity="0.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
+    <polygon points="24,10 38,16 24,22 10,16" fill="url(#rTop)"/>
+    <polygon points="10,16 24,22 24,37 10,31" fill="url(#rLeft)"/>
+    <polygon points="38,16 24,22 24,37 38,31" fill="url(#rRight)"/>
+    <circle cx="24" cy="16" r="2.5" fill="#ffffff"/>
+  </g>
+</svg>

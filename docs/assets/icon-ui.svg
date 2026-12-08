@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="36" height="36" fill="none">
+  <defs>
+    <linearGradient id="uTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="uLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="uRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d1628" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
+    <polygon points="24,10 38,16 24,22 10,16" fill="url(#uTop)"/>
+    <polygon points="10,16 24,22 24,37 10,31" fill="url(#uLeft)"/>
+    <polygon points="38,16 24,22 24,37 38,31" fill="url(#uRight)"/>
+  </g>
+</svg>
